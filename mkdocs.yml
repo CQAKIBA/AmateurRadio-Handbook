@@ -66,6 +66,7 @@ theme:
 
 hooks:
   - hooks/club_directory.py
+  - hooks/external_links.py
 
 markdown_extensions:
   - tables
